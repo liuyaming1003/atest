@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Cached market data
+data/raw/*.csv
+!data/raw/.gitkeep
+data/raw/meta_*.json
+
+# Universe ledger generated locally (large)
+data/universe/a_shares.csv
+data/universe/table.html
+data/universe/trades/*.json
