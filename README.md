@@ -1,0 +1,2 @@
+# atest
+a test auto
